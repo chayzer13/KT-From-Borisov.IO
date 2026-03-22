@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Профиль пользователя</title>
+</head>
+<body>
+  <h1>Ваш профиль</h1>
+  <p>Текущий email: <%= email %></p>
+  
+  <h2>Сменить email</h2>
+  <form action="/update-email" method="POST">
+    <input type="email" name="email" required>
+    <button type="submit">Обновить</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{"timestamp":"2026-03-22T22:46:03.162Z","event":"USER_REGISTERED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.231Z","event":"USER_REGISTERED","username":"admin1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.290Z","event":"USER_REGISTERED","username":"moderator1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.352Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:03.354Z","event":"LOGIN_ATTEMPT","username":"nonexistent","success":false,"ip":"::ffff:127.0.0.1","reason":"Пользователь не найден"}
+{"timestamp":"2026-03-22T22:46:03.423Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:03.488Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.1","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:03.548Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.2","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:03.619Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.3","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:03.623Z","event":"TOKEN_REFRESHED","username":"userId:2","ip":"10.0.0.4","details":null}
+{"timestamp":"2026-03-22T22:46:03.625Z","event":"PASSWORD_RESET_REQUESTED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.685Z","event":"PASSWORD_RESET_COMPLETED","username":"userId:1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.748Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.5","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:03.810Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"10.0.0.6","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:03.870Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.7","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:03.872Z","event":"USER_LOGOUT","username":"userId:2","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:03.932Z","event":"USER_REGISTERED","username":"<script>alert(1)</script>","ip":"10.0.0.8","details":null}
+{"timestamp":"2026-03-22T22:46:17.070Z","event":"USER_REGISTERED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.136Z","event":"USER_REGISTERED","username":"admin1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.196Z","event":"USER_REGISTERED","username":"moderator1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.257Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:17.259Z","event":"LOGIN_ATTEMPT","username":"nonexistent","success":false,"ip":"::ffff:127.0.0.1","reason":"Пользователь не найден"}
+{"timestamp":"2026-03-22T22:46:17.320Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:17.384Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.1","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:17.452Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.2","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:17.520Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.3","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:17.524Z","event":"TOKEN_REFRESHED","username":"userId:2","ip":"10.0.0.4","details":null}
+{"timestamp":"2026-03-22T22:46:17.525Z","event":"PASSWORD_RESET_REQUESTED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.586Z","event":"PASSWORD_RESET_COMPLETED","username":"userId:1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.649Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.5","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:17.709Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"10.0.0.6","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:46:17.770Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.7","reason":"OK"}
+{"timestamp":"2026-03-22T22:46:17.772Z","event":"USER_LOGOUT","username":"userId:2","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:46:17.834Z","event":"USER_REGISTERED","username":"<script>alert(1)</script>","ip":"10.0.0.8","details":null}
+{"timestamp":"2026-03-22T22:52:16.095Z","event":"USER_REGISTERED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.163Z","event":"USER_REGISTERED","username":"admin1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.224Z","event":"USER_REGISTERED","username":"moderator1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.286Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:52:16.288Z","event":"LOGIN_ATTEMPT","username":"nonexistent","success":false,"ip":"::ffff:127.0.0.1","reason":"Пользователь не найден"}
+{"timestamp":"2026-03-22T22:52:16.350Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"::ffff:127.0.0.1","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:52:16.414Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.1","reason":"OK"}
+{"timestamp":"2026-03-22T22:52:16.476Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.2","reason":"OK"}
+{"timestamp":"2026-03-22T22:52:16.547Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.3","reason":"OK"}
+{"timestamp":"2026-03-22T22:52:16.551Z","event":"TOKEN_REFRESHED","username":"userId:2","ip":"10.0.0.4","details":null}
+{"timestamp":"2026-03-22T22:52:16.552Z","event":"PASSWORD_RESET_REQUESTED","username":"testuser","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.615Z","event":"PASSWORD_RESET_COMPLETED","username":"userId:1","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.678Z","event":"LOGIN_ATTEMPT","username":"testuser","success":true,"ip":"10.0.0.5","reason":"OK"}
+{"timestamp":"2026-03-22T22:52:16.739Z","event":"LOGIN_ATTEMPT","username":"testuser","success":false,"ip":"10.0.0.6","reason":"Неверный пароль"}
+{"timestamp":"2026-03-22T22:52:16.800Z","event":"LOGIN_ATTEMPT","username":"admin1","success":true,"ip":"10.0.0.7","reason":"OK"}
+{"timestamp":"2026-03-22T22:52:16.801Z","event":"USER_LOGOUT","username":"userId:2","ip":"::ffff:127.0.0.1","details":null}
+{"timestamp":"2026-03-22T22:52:16.864Z","event":"USER_REGISTERED","username":"<script>alert(1)</script>","ip":"10.0.0.8","details":null}
